@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+    base: '/Polymarket_AI_Assistant/',
     server: {
         proxy: {
             // Proxy requests from /api/polymarket to the real API
@@ -11,5 +12,10 @@ export default defineConfig({
                 secure: true
             }
         }
+    },
+    build: {
+        outDir: 'dist',
+        assetsDir: 'assets',
+        sourcemap: false
     }
 });
