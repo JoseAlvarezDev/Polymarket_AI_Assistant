@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Sitemap: https://josealvarezdev.github.io/Polymarket-AI/sitemap.xml
+
+# AI Bots
+User-agent: GPTBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
