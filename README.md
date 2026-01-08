@@ -2,13 +2,13 @@
   <img src="public/logo.png" alt="Polymarket AI Logo" width="120" />
   <h1>Polymarket AI Assistant</h1>
   <p>
-    <strong>Tu Analista Inteligente para Mercados de Predicción</strong>
+    <strong>Your Intelligent Analyst for Prediction Markets</strong>
   </p>
   <p>
-    <a href="https://josealvarezdev.github.io/Polymarket-AI/">Demo en Vivo</a> •
-    <a href="#características">Características</a> •
-    <a href="#instalación">Instalación</a> •
-    <a href="#privacidad">Privacidad</a>
+    <a href="https://josealvarezdev.github.io/Polymarket-AI/">Live Demo</a> •
+    <a href="#features">Features</a> •
+    <a href="#installation">Installation</a> •
+    <a href="#privacy">Privacy</a>
   </p>
   
   ![Version](https://img.shields.io/badge/version-1.2.0-blue.svg)
@@ -19,83 +19,83 @@
 
 ---
 
-**Polymarket AI Assistant** es una aplicación web progresiva (PWA) de vanguardia diseñada para proporcionar análisis en tiempo real, cálculo de probabilidades y soporte educativo sobre los mercados de predicción de Polymarket.
+**Polymarket AI Assistant** is a cutting-edge Progressive Web App (PWA) designed to provide real-time analysis, probability calculation, and educational support for Polymarket prediction markets.
 
-Construida con una filosofía **"Local-First"**, esta aplicación se ejecuta completamente en tu navegador, conectando directamente con tus modelos de IA preferidos (DeepSeek, OpenAI, Claude o LLMs locales vía Ollama) sin servidores intermedios que almacenen tus datos.
+Built with a **"Local-First"** philosophy, this application runs entirely in your browser, connecting directly to your preferred AI models (DeepSeek, OpenAI, Claude, or local LLMs via Ollama) without intermediate servers storing your data.
 
-## 🚀 Características Principales
+## 🚀 Key Features
 
-### 🧠 Soporte Multi-Modelo Universal
-No estás atado a un solo proveedor. Configura tu propia API Key o endpoint local:
-- **Nube**: OpenAI (GPT-4), Anthropic (Claude 3.5), Google (Gemini), DeepSeek V3, xAI (Grok).
-- **Local / Privado**: Conecta con **Ollama**, **LMStudio** o **LocalAI** corriendo en tu propia máquina.
-- **Custom**: Soporte para cualquier API compatible con OpenAI (OpenRouter, Together AI, Perplexity).
+### 🧠 Universal Multi-Model Support
+You are not tied to a single provider. Configure your own API Key or local endpoint:
+- **Cloud**: OpenAI (GPT-4), Anthropic (Claude 3.5), Google (Gemini), DeepSeek V3, xAI (Grok).
+- **Local / Private**: Connect with **Ollama**, **LMStudio**, or **LocalAI** running on your own machine.
+- **Custom**: Support for any OpenAI-compatible API (OpenRouter, Together AI, Perplexity).
 
-### 📊 Datos de Mercado en Tiempo Real
-- Sincronización directa con la API de Polymarket.
-- Análisis de probabilidades, volumen y tendencias actuales.
-- Proxy inteligente para evitar bloqueos CORS (Vite Proxy en Dev, AllOrigins en Prod).
+### 📊 Real-Time Market Data
+- Direct synchronization with the Polymarket API.
+- Analysis of current probabilities, volume, and trends.
+- Smart proxy to handle CORS issues (Vite Proxy in Dev, AllOrigins in Prod).
 
-### 📱 Experiencia Nativa (PWA)
-- **Instalable**: Añade la app a tu pantalla de inicio en iOS y Android.
-- **Offline-First**: La interfaz carga instantáneamente incluso sin conexión gracias a Service Workers avanzados.
-- **Diseño Responsive**: Interfaz adaptativa "Glassmorphism" que funciona en móviles, tablets y escritorio.
+### 📱 Native Experience (PWA)
+- **Installable**: Add the app to your home screen on iOS and Android.
+- **Offline-First**: The interface loads instantly even without a connection thanks to advanced Service Workers.
+- **Responsive Design**: Adaptive "Glassmorphism" interface that works on mobile, tablets, and desktop.
 
-### 🔒 Privacidad Total
-- **Cero Tracking**: No utilizamos cookies de rastreo ni analytics invasivos.
-- **Local Storage**: Tus claves de API y tu historial de chat se guardan **exclusivamente** en tu navegador (`localStorage`).
-- **Código Abierto**: Transparencia total sobre cómo se manejan tus datos.
+### 🔒 Total Privacy
+- **Zero Tracking**: We do not use tracking cookies or invasive analytics.
+- **Local Storage**: Your API keys and chat history are stored **exclusively** in your browser (`localStorage`).
+- **Open Source**: Full transparency on how your data is handled.
 
-## 🛠️ Tecnologías
+## 🛠️ Technologies
 
 - **Core**: HTML5, Vanilla JavaScript (ES Modules), CSS3 Variables.
-- **Build Tool**: [Vite](https://vitejs.dev/) (para un desarrollo ultrarrápido).
-- **Estilos**: CSS personalizado con diseño Glassmorphism y animaciones.
-- **Seguridad**: Sanitización de Markdown contra XSS, gestión segura de secretos en cliente.
+- **Build Tool**: [Vite](https://vitejs.dev/) (for ultra-fast development).
+- **Styles**: Custom CSS with Glassmorphism design and animations.
+- **Security**: Markdown sanitization against XSS, secure client-side secret management.
 
-## ⚡ Instalación y Uso
+## ⚡ Installation and Usage
 
-### Prerrequisitos
-- Node.js 18+ instalado.
+### Prerequisites
+- Node.js 18+ installed.
 
-### Pasos
-1.  **Clonar el repositorio**
+### Steps
+1.  **Clone the repository**
     ```bash
     git clone https://github.com/JoseAlvarezDev/Polymarket-AI.git
     cd Polymarket-AI
     ```
 
-2.  **Instalar dependencias**
+2.  **Install dependencies**
     ```bash
     npm install
     ```
 
-3.  **Iniciar servidor de desarrollo**
+3.  **Start development server**
     ```bash
     npm run dev
     ```
-    La aplicación estará disponible en `http://localhost:5173`.
+    The application will be available at `http://localhost:5173`.
 
-4.  **Construir para producción**
+4.  **Build for production**
     ```bash
     npm run build
     ```
 
-## ⚙️ Configuración de API
-Para usar la IA, necesitas configurar tus propias claves:
-1.  Abre la aplicación y haz clic en el icono de **Configuración** en la barra lateral.
-2.  Ingresa tu API Key del proveedor deseado (ej. DeepSeek key).
-3.  Para **Ollama/Local**: Asegúrate de que tu servidor local permita CORS (`OLLAMA_ORIGINS="*" ollama serve`).
+## ⚙️ API Configuration
+To use the AI, you need to configure your own keys:
+1.  Open the application and click on the **Settings** icon in the sidebar.
+2.  Enter your API Key for the desired provider (e.g., DeepSeek key).
+3.  For **Ollama/Local**: Ensure your local server allows CORS (`OLLAMA_ORIGINS="*" ollama serve`).
 
-## 📄 Licencia
+## 📄 License
 
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ✍️ Autor
+## ✍️ Author
 
 **Jose Alvarez Dev**
 - 🌐 [GitHub Profile](https://github.com/JoseAlvarezDev)
-- 💼 Especialista en Desarrollo Web & Integración de IA.
+- 💼 Web Development & AI Integration Specialist.
 
 ---
 <div align="center">
