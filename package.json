@@ -1,0 +1,15 @@
+{
+  "name": "polymarket-ai-chatbot",
+  "private": true,
+  "author": "Jose Alvarez Dev",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "cors": "^2.8.5",
+    "vite": "latest"
+  }
+}

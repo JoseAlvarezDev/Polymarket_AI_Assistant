@@ -1,0 +1,9 @@
+# AI Context File
+Title: Polymarket AI Assistant
+Description: An advanced AI interface for interacting with Polymarket prediction markets, analyzing odds, and calculating potential returns.
+Capabilities:
+- Real-time market trending data
+- Odds calculation
+- API integration with OpenAI, DeepSeek, Claude, and local LLMs
+- Privacy-focused (Local Storage)
+Authored-By: Jose Alvarez Dev
